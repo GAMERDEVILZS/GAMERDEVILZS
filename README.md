@@ -8,5 +8,5 @@ Final-year BCA student at **Invertis University**, **CRC Student Coordinator**, 
 - **6G & Wireless Simulation:** Exploring AI-RAN and digital twin modeling through NVIDIA AI Aerial.
 
 #### 🔗 Connect With Me
-- **LinkedIn:** [linkedin.com](https://linkedin.com/krishnaguptahere)
+- **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/krishnaguptahere)
 - **Portfolio:** [gamerdevilzs.github.io](https://github.io/GAMERDEVILZS)
