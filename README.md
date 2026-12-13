@@ -7,6 +7,6 @@ Final-year BCA student at **Invertis University**, **CRC Student Coordinator**, 
 - **Full-Stack Web Apps:** End-to-end systems built with React, TypeScript, Node.js, Express, and MongoDB.
 - **6G & Wireless Simulation:** Exploring AI-RAN and digital twin modeling through NVIDIA AI Aerial.
 
-### 🔗 Connect With Me
-- **LinkedIn:** [linkedin.com](https://linkedin.com)
+#### 🔗 Connect With Me
+- **LinkedIn:** [linkedin.com](https://linkedin.com%2Fin%2Fkrishnaguptahere)
 - **Portfolio:** [gamerdevilzs.github.io](https://github.io)
